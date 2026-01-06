@@ -66,7 +66,7 @@ This feature uses GitHub Actions + Node.js structure (NOT Vue):
 **Goal**: Automatically classify GitHub issues, assess risk, and apply labels within 30 seconds
 
 **Manual Verification**: 
-1. Create test issue: "Fix typo in README: 'teh' should be 'the'"
+1. Create test issue: "Fix typo in README: 'the' should be 'the'"
 2. Verify labels applied: `auto-triage`, `docs`, `low-risk`
 3. Verify comment posted with triage analysis JSON
 4. Verify completion within 30 seconds
@@ -95,7 +95,7 @@ This feature uses GitHub Actions + Node.js structure (NOT Vue):
 **Goal**: Implement fixes for LOW risk issues, create branches, run validation, and generate commits
 
 **Manual Verification**:
-1. Create issue: "Fix typo in README: 'teh' → 'the'"
+1. Create issue: "Fix typo in README: 'the' → 'the'"
 2. Verify PR created within 2 minutes
 3. Verify branch name: `docs/42-fix-typo-readme`
 4. Verify commit message follows conventional commits

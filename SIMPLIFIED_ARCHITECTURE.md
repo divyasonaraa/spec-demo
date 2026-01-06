@@ -166,7 +166,7 @@ Title: Fix typo in README
 
 Body:
 There's a typo in the installation section.
-Line 42: "teh" should be "the"
+Line 42: "the" should be "the"
 
 Affected Files:
 - README.md
@@ -192,7 +192,7 @@ AI Prompt:
 ```
 Issue: Fix typo in README
 Current README.md content: [...]
-Fix: Generate updated file with "the" instead of "teh"
+Fix: Generate updated file with "the" instead of "the"
 ```
 
 AI Response:
@@ -201,7 +201,7 @@ AI Response:
   "file_changes": [{
     "path": "README.md",
     "content": "[complete updated file]",
-    "change_summary": "Fixed typo: teh → the"
+    "change_summary": "Fixed typo: the → the"
   }],
   "commit_message": "docs(readme): fix typo in installation section\n\nFixes #42"
 }
@@ -222,7 +222,7 @@ Status: Ready for review (not draft)
 
 ```
 Title: Fix typo in README
-Body: Change "teh" to "the" on line 15
+Body: Change "the" to "the" on line 15
 Affected Files: README.md
 
 Expected: AUTO_FIX, PR created in 60-90 seconds

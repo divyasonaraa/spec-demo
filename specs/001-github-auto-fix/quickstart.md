@@ -327,7 +327,7 @@ config/secrets/ @security-team
 
 1. **Create a test issue**:
    - Title: "Fix typo in README"
-   - Body: "Line 10 has 'teh' instead of 'the'"
+   - Body: "Line 10 has 'the' instead of 'the'"
 
 2. **Monitor workflow**:
    - Go to **Actions** tab

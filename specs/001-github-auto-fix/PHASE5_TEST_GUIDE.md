@@ -158,7 +158,7 @@ Files:
 ---
 
 ### Test 7: Safe Change (Negative Test)
-**Issue Title**: `Fix typo in README: teh → the`
+**Issue Title**: `Fix typo in README: the → the`
 
 **Issue Body**:
 ```markdown
